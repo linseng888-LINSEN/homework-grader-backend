@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+opencv-python-headless
+easyocr
+python-multipart
+numpy
+torch
+torchvision
